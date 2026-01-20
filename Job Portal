@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkIndia - Find Jobs Near You</title>
+</head>
+<body>
+    <table width="100%" cellpadding="10" bgcolor="#2563eb">
+        <tr>
+            <td>
+                <table width="100%" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td><font color="white" size="5"><b>WorkIndia</b></font></td>
+                        <td align="right">
+                            <font color="white">
+                                <a href="#jobs"><font color="white">Find Jobs</font></a> |
+                                <a href="#post"><font color="white">Post Job</font></a> |
+                                <a href="#login"><font color="white">Login</font></a> |
+                                <a href="#register"><font color="white">Register</font></a>
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" cellpadding="30" bgcolor="#667eea">
+        <tr>
+            <td align="center">
+                <font color="white" size="6"><b>Find Your Dream Job Today</b></font>
+                <br><br>
+                <font color="white" size="4">3.5 Crore+ Candidates | 750+ Cities | Direct Employer Contact</font>
+                <br><br>
+                <form>
+                    <input type="text" placeholder="Job Title, Keywords" size="30">
+                    <select>
+                        <option>Select Location</option>
+                        <option>Mumbai</option>
+                        <option>Delhi</option>
+                        <option>Bangalore</option>
+                        <option>Pune</option>
+                        <option>Chennai</option>
+                        <option>Hyderabad</option>
+                        <option>Kolkata</option>
+                        <option>Ahmedabad</option>
+                    </select>
+                    <input type="submit" value="Search Jobs">
+                </form>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" cellpadding="20">
+        <tr>
+            <td>
+                <font size="5"><b>Popular Job Categories</b></font>
+                <br><br>
+                <table width="100%" border="1" cellpadding="15">
+                    <tr>
+                        <td width="25%">
+                            <b>Delivery & Driver Jobs</b><br>
+                            Zomato, Swiggy, Uber, Logistics
+                        </td>
+                        <td width="25%">
+                            <b>Telecaller & Sales</b><br>
+                            Customer Care, Telesales, BPO
+                        </td>
+                        <td width="25%">
+                            <b>Back Office & Data Entry</b><br>
+                            Admin, Office Assistant, Clerk
+                        </td>
+                        <td width="25%">
+                            <b>Hotel & Hospitality</b><br>
+                            Cook, Waiter, Housekeeping
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <b>Beauty & Salon</b><br>
+                            Beautician, Makeup Artist, Stylist
+                        </td>
+                        <td>
+                            <b>Work From Home</b><br>
+                            Remote, Online, Flexible Jobs
+                        </td>
+                        <td>
+                            <b>Technical & Engineering</b><br>
+                            Mechanical, Civil, IT Support
+                        </td>
+                        <td>
+                            <b>Accounting & Finance</b><br>
+                            Accountant, Tally Operator, GST
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <b>Construction & Labour</b><br>
+                            Mason, Carpenter, Helper
+                        </td>
+                        <td>
+                            <b>Retail & Store</b><br>
+                            Cashier, Sales Executive, Manager
+                        </td>
+                        <td>
+                            <b>Healthcare & Nursing</b><br>
+                            Nurse, Compounder, Pharmacist
+                        </td>
+                        <td>
+                            <b>Teaching & Education</b><br>
+                            Teacher, Tutor, Trainer
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" cellpadding="20" bgcolor="#f9fafb">
+        <tr>
+            <td>
+                <font size="5"><b>Latest Jobs</b></font>
+                <br><br>
+                <table width="100%" border="1" cellpadding="15">
+                    <tr>
+                        <td>
+                            <font size="4"><b>Delivery Boy - Swiggy</b></font><br>
+                            Swiggy - Mumbai<br>
+                            Salary: ₹15,000 - ₹20,000/month | Location: Multiple Locations | Full Time<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Telecaller - Customer Support</b></font><br>
+                            ABC Solutions - Delhi<br>
+                            Salary: ₹12,000 - ₹18,000/month | Location: Delhi NCR | Day Shift<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Data Entry Operator</b></font><br>
+                            Tech Corp - Bangalore<br>
+                            Salary: ₹10,000 - ₹15,000/month | Location: Bangalore | Full Time<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Cook - Multi Cuisine</b></font><br>
+                            Hotel Paradise - Pune<br>
+                            Salary: ₹18,000 - ₹25,000/month | Location: Pune | Full Time<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Beautician - Female</b></font><br>
+                            Lakme Salon - Chennai<br>
+                            Salary: ₹12,000 - ₹20,000/month | Location: Chennai | Flexible Hours<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Warehouse Helper</b></font><br>
+                            Amazon - Hyderabad<br>
+                            Salary: ₹14,000 - ₹18,000/month | Location: Hyderabad | Night Shift Available<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Sales Executive - Retail</b></font><br>
+                            Big Bazaar - Kolkata<br>
+                            Salary: ₹10,000 - ₹16,000/month | Location: Kolkata | Full Time<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <font size="4"><b>Accountant - Tally Expert</b></font><br>
+                            CA Firm - Ahmedabad<br>
+                            Salary: ₹15,000 - ₹25,000/month | Location: Ahmedabad | Day Shift<br>
+                            <br><input type="button" value="Apply Now">
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" cellpadding="20">
+        <tr>
+            <td>
+                <font size="5"><b>Why Choose WorkIndia?</b></font>
+                <br><br>
+                <table width="100%" border="1" cellpadding="15">
+                    <tr>
+                        <td width="33%" align="center">
+                            <b>Easy Registration</b><br><br>
+                            Register in just 30 seconds with your mobile number via OTP
+                        </td>
+                        <td width="33%" align="center">
+                            <b>Verified Jobs</b><br><br>
+                            100% verified job listings from genuine employers
+                        </td>
+                        <td width="33%" align="center">
+                            <b>Direct HR Contact</b><br><br>
+                            Get direct interview calls from HR - No middlemen
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center">
+                            <b>Personalized Alerts</b><br><br>
+                            Job alerts based on your location and skills
+                        </td>
+                        <td align="center">
+                            <b>100% Free</b><br><br>
+                            No hidden charges - Free for job seekers forever
+                        </td>
+                        <td align="center">
+                            <b>Quick Hiring</b><br><br>
+                            Get hired in 48 hours - Fast and efficient process
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" cellpadding="30" bgcolor="#f3f4f6">
+        <tr>
+            <td align="center">
+                <font size="5"><b>Ready to Start Your Career?</b></font>
+                <br><br>
+                Join 3.5 Crore+ candidates finding jobs on WorkIndia
+                <br><br>
+                <input type="button" value="Register Now - It's Free!" style="font-size: 16px; padding: 10px 20px;">
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" cellpadding="20" bgcolor="#1f2937">
+        <tr>
+            <td align="center">
+                <font color="white">
+                    &copy; 2025 WorkIndia. All rights reserved.<br>
+                    Mumbai | Delhi | Bangalore | Pune | Chennai | 750+ Cities
+                </font>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
