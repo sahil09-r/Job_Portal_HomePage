@@ -147,4 +147,29 @@ document.addEventListener("DOMContent", function () {
         });
     }
 
+    const searchForm = document.querySelector("form");
+
+searchForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const keyword = document.querySelector("input[type='text']").value.toLowerCase().trim();
+    const location = document.querySelector("select").value.toLowerCase();
+
+    const allRows = document.querySelectorAll("table tr");
+
+    allRows.forEach(function (row) {
+
+        const applyBtn = row.querySelector("input[value='Apply Now']");
+        if (!applyBtn) return;   // Skip non-job rows
+
+        const text = row.innerText.toLowerCase();
+
+        const matchesKeyword = keyword === "" || text.includes(keyword);
+        const matchesLocation = location === "select location" || text.includes(location);
+
+        row.style.display = (matchesKeyword && matchesLocation) ? "" : "none";
+    });
 });
+
+});
+
